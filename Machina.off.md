@@ -4,17 +4,16 @@
 
 #### `machina.off( eventName, callback );`
 
-* `eventName` - string argument name from which you are unsubscribing*
+* `eventName` - string argument name from which you are unsubscribing (note: the only event currently emitted by the machina namespace is the `newfsm` event).
 * `callback` - reference to the function that was used to subscribe
 
 Example Usage:
 ```javascript
-var callback = function(fsm) {
-    // does something with the fsm
-};
 
 // to subscribe
-machina.on("newfsm", callback);
+var callback = machina.on("newfsm", function(fsm) {
+    // does something with the fsm
+});
 
 // to unsubscribe:
 machina.off("newfsm", callback);
