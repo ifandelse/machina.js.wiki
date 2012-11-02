@@ -1,4 +1,4 @@
-## `machina.utils.makeFsmNamespace`
+## `machina.utils.makeFsmNamespace()`
 
 ***description:*** used internally to provide a namespace for each FSM instance created.
 
