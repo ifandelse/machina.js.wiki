@@ -1,0 +1,1 @@
+## Calling `new machina.Fsm()`
