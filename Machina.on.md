@@ -8,12 +8,12 @@
 * `callback` - reference to the subscriber callback, or an anonymous function.
 
 Example Usage:
-```javascript 
-    // to subscribe
-    var callback = machina.on("newfsm", function(fsm) {
-        // does something with the fsm
-    });
+```javascript
+// to subscribe
+var callback = machina.on("newfsm", function(fsm) {
+    // does something with the fsm
+});
 
-    // to unsubscribe:
-    machina.off("newfsm", callback);
+// to unsubscribe:
+machina.off("newfsm", callback);
 ```
