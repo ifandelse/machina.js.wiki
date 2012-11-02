@@ -1,4 +1,4 @@
-## `machina.utils.getDefaultOptions`
+## `machina.utils.getDefaultOptions()`
 
 ***description:*** Called internally by machina as new FSMs are being created.  The object returned provides a set of default values that are extended onto the instance in its constructor function.  You can override this with your own implementation - but be aware that overriding it incorrectly will cause you finite state machines to become infinite kitten-eating machines of fail.
 
