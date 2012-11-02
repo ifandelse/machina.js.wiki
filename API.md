@@ -7,3 +7,5 @@
     * [`on`](https://github.com/ifandelse/machina.js/wiki/machina.on)
     * [`trigger`](https://github.com/ifandelse/machina.js/wiki/machina.trigger)
     * [`utils`](https://github.com/ifandelse/machina.js/wiki/machina.utils)
+        * [`makeFsmNamespace`](https://github.com/ifandelse/machina.js/wiki/machina.utils.makeFsmNamespace)
+        * [`getDefaultOptions`](https://github.com/ifandelse/machina.js/wiki/machina.utils.getDefaultOptions)
