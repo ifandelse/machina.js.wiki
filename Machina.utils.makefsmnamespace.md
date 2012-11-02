@@ -6,7 +6,6 @@
 
 You can override this with your own implementation if you desire - all you need to do is return a string.  Here's an example:
 
-Example Usage:
 ```javascript
 machina.utils.makeFsmNamespace = (function() {
     return function () {
