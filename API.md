@@ -1,0 +1,7 @@
+* [The `machina` object](https://github.com/ifandelse/machina.js/wiki/The-machina-object)
+    * [`eventListeners`](https://github.com/ifandelse/machina.js/wiki/machina.off)
+    * [`Fsm`](https://github.com/ifandelse/machina.js/wiki/machina.Fsm)
+    * [`off`](https://github.com/ifandelse/machina.js/wiki/machina.off)
+    * [`on`](https://github.com/ifandelse/machina.js/wiki/machina.on)
+    * [`trigger`](https://github.com/ifandelse/machina.js/wiki/machina.off)
+    * [`utils`](https://github.com/ifandelse/machina.js/wiki/machina.utils)
