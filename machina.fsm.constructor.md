@@ -10,3 +10,52 @@ Member           | Description
 `states`         | An object where each top-level (own) property is a 'state', and each state property is an object containing the input handlers the FSM should utilize while in that state. Input handlers can be functions, a string value that matches another state name, or one of the special handlers (_onEnter, _onExit or the * catch-All handler).
 `namespace`      | A string value used as a namespace for the FSM, should it be (for example) wired into a message bus.
 `initialize`     | A function that is executed once the instance of the FSM has been created. This gives you a chance to perform any initialization concerns on the FSM before machina itself triggers the newfsm event and before the FSM transitions into the initialState.
+
+
+One of many possible examples of new-ing up an FSM:
+
+```javascript
+var fsm = new machina.Fsm( {
+
+	namespace : 'connectivity',
+
+	initialState : "offline",
+
+	states : {
+		probing : {
+			_onEnter : function () {
+				var self = this;
+				if ( !self.wiredUp ) {
+					useStethoscope( self, stethoscope );
+					self.wiredUp = true;
+				}
+				stethoscope.checkHeartbeat();
+			},
+			heartbeat : "online",
+			"no-heartbeat" : "disconnected",
+			"go.offline" : "offline",
+			"*" : function () {
+				this.deferUntilTransition();
+			}
+		},
+
+		online : {
+			"window.offline"  : "probing",
+			"appCache.error"  : "probing",
+			"request.timeout" : "probing",
+			"go.offline"      : "offline"
+		},
+
+		disconnected : {
+			"window.online"        : "probing",
+			"appCache.downloading" : "probing",
+			"go.online"            : "probing",
+			"go.offline"           : "offline"
+		},
+
+		offline : {
+			"go.online" : "probing"
+		}
+	}
+} );
+```
