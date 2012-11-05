@@ -22,9 +22,7 @@ Member              | Description
 Member                                 | Description
 -------------------------------------- | ------------- |
 `initialize()`                         | The prototype implementation is simply a no-op.  The intention is for the developer to override this method if needed.
-```javascript
-trigger(eventName [, arg1, arg2…])
-```   | Method used to trigger/emit an event. The first argument is the string name of the event.  Subsequent arguments are optional, and will be passed to the susbcriber callback(s) in the same order.
+trigger(eventName [, arg1, arg2…])`    | Method used to trigger/emit an event. The first argument is the string name of the event.  Subsequent arguments are optional, and will be passed to the susbcriber callback(s) in the same order.
 `handle( event [, arg1, arg2…])`       | The `handle` call is the primary way you tell the FSM to handle input.  The `event` argument is the name of the event.  Subsequent arguments will be passed to the handler method (if one exists) for that `event`.  Calling `handle` tells the FSM to look in the current state for an explicit handler for the `event`.  If one does not exist, the FSM checks the current state for a `*` ('catch-all') handler, and if one isn't found, it checks the FSM for a top level `*` handler. If none of these are found, the FSM will ignore the input other than emitting a `nohandler` event.
 `transition(state)`                    | The method used to transition the FSM to a new state.  This should always be used instead of manually assigning the `state` instance property. `transition` will cause the current state's `_onExit` handler to run (if applicable), the new state's `_onEnter` handler to run, and for any queued events to be run in the new state.
 `processQueue(type)`                   | Called internally by machina during a transition. It iterates over any queued events (in the `eventQueue` array) and replays any that fit the constraints of the new state. The `type` argument can be `transition` or `handler`.
