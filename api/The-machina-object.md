@@ -1,6 +1,6 @@
 The "top level" machina object provides a namespace for machina's facilities.
 
-* If you are not using machina without an AMD loader, this object will be attached to the window.
+* If you are not using machina with an AMD loader, this object will be attached to the window.
 * The AMD build returns the `machina` object from the module (and you can do with it what you need from there).
 * The node.js build returns the `machina` object as the `module.exports`.
 
