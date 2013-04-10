@@ -4,5 +4,5 @@ Welcome to the machina.js wiki!
 * [API Documentation](https://github.com/ifandelse/machina.js/wiki/API)
 * [Contributing to machina.js](https://github.com/ifandelse/machina.js/wiki/Contributing)
 * [Plugins](https://github.com/ifandelse/machina.js/wiki/Plugins)
-* [Projects/Apps Using machina.js](https://github.com/ifandelse/machina.js/wiki/ProjectsUsingMachina)
+* [Projects/Apps Using machina.js](https://github.com/ifandelse/machina.js/wiki/Projects-Using-Machina)
 * [Blogs](https://github.com/ifandelse/machina.js/wiki/Blogs)
