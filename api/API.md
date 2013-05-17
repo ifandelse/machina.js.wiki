@@ -9,3 +9,4 @@
     * [`utils`](https://github.com/ifandelse/machina.js/wiki/machina.utils)
         * [`makeFsmNamespace()`](https://github.com/ifandelse/machina.js/wiki/machina.utils.makeFsmNamespace)
         * [`getDefaultOptions()`](https://github.com/ifandelse/machina.js/wiki/machina.utils.getDefaultOptions)
+* [FSM events](https://github.com/ifandelse/machina.js/wiki/FSM-events)
