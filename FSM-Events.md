@@ -1,4 +1,4 @@
-You can easily emit your own custom events anywhere inside your FSM by using the `[emit]()` method:
+You can easily emit your own custom events anywhere inside your FSM by using the [`emit`](https://github.com/ifandelse/machina.js/wiki/machina.Fsm) method:
 
 ```javascript
 var fsm = new machina.Fsm({
