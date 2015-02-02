@@ -17,4 +17,4 @@
         * [getDefaultClientMeta](https://github.com/ifandelse/machina.js/wiki/machina.utils.getDefaultClientMeta)
         * [createUUID](https://github.com/ifandelse/machina.js/wiki/machina.utils.createUUID)
 * [FSM events](https://github.com/ifandelse/machina.js/wiki/FSM-events)
-* [Hierarchical FSMs](https://github.com/ifandelse/machina.js/wiki/HierarchicalFsm.md)
+* [Hierarchical FSMs](https://github.com/ifandelse/machina.js/wiki/HierarchicalFsm)
