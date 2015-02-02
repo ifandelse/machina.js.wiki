@@ -1,1 +1,7 @@
 [TripCase](http://travel.tripcase.com/inside-view-the-technology-behind-the-new-tripcase)
+[LeanKit](http://leankit.com/)
+[lux.js](https://github.com/LeanKit-Labs/lux.js)
+[nonstop](https://github.com/LeanKit-Labs/nonstop)
+[autohost](https://github.com/LeanKit-Labs/autohost)
+[seriate](https://github.com/LeanKit-Labs/seriate)
+[halon](https://github.com/LeanKit-Labs/halon)

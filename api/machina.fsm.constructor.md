@@ -1,6 +1,10 @@
-## Calling `new machina.Fsm()`
+## Calling `new machina.Fsm( options )`
 
-When you are creating a new FSM, the constructor function takes one argument: an options object providing the FSM instance its states, handlers and other properties/behavior which it needs to function. The values on the options argument can include the members below - along with any other property or methods you provide.
+When you are creating a new FSM, the constructor function takes one argument: an options object providing the FSM instance its states, handlers and other properties/behavior which it needs to function.
+
+Fsm instances will contain any properties returned from [machina.utils.getDefaultOptions](https://github.com/ifandelse/machina.js/wiki/machina.utils.getDefaultOptions) and [getDefaultClientMeta](https://github.com/ifandelse/machina.js/wiki/machina.utils.getDefaultClientMeta).
+
+The values on the `options` argument can include/override any of the members provided by `getDefaultOptions` and `getDefaultClientMeta` - along with any other property or methods you provide. The most common instance members you will utilize are as follows:
 
 
 Member           | Description
@@ -17,7 +21,7 @@ One of many possible examples of new-ing up an FSM:
 ```javascript
 var fsm = new machina.Fsm( {
 
-	namespace : 'connectivity',
+	namespace : "connectivity",
 
 	initialState : "offline",
 

@@ -10,10 +10,13 @@
 Example Usage:
 ```javascript
 // to subscribe
-var callback = machina.on("newfsm", function(fsm) {
+var callback = function(fsm) {
     // does something with the fsm
-});
+};
+var listener = machina.on("newfsm", callback);
 
 // to unsubscribe:
 machina.off("newfsm", callback);
+// OR
+listener.off();
 ```

@@ -1,6 +1,5 @@
 Welcome to the machina.js wiki!
 
-* [machina.js Concepts](https://github.com/ifandelse/machina.js/wiki/Concepts)
 * [API Documentation](https://github.com/ifandelse/machina.js/wiki/API)
 * [Contributing to machina.js](https://github.com/ifandelse/machina.js/wiki/Contributing)
 * [Plugins](https://github.com/ifandelse/machina.js/wiki/Plugins)
