@@ -11,7 +11,7 @@ Member              | Description
 `states`            | An object where each top-level (own) property is a 'state', and each state property is an object containing the input handlers the FSM should utilize while in that state. Input handlers can be functions, a string value that matches another state name, or one of the special handlers (_onEnter, _onExit or the * catch-All handler). Please note that not including a states object will render your FSM useless (unless it's being used a base for more constructor extensions).
 `namespace`         | A string value used as a namespace for the FSM, should it be (for example) wired into a message bus.
 
-### `machina.Fsm` prototype members
+### `machina.BehavioralFsm` prototype members
 
 Member                                 | Description
 -------------------------------------- | ------------- |
@@ -23,6 +23,7 @@ Member                                 | Description
 `clearQueue( client [, stateName] )` | Helper method that empties part or all of the client's `inputQueue` array. The `client` is the state you want the behavioral FSM to act upon. Not providing the `stateName` argument will empty the entire queue. If you optionally provide the `stateName` (string) argument value, it will clear the queue of any events that have been deferred until a state transition into the state matching `stateName`.
 `deferUntilTransition( client, [ stateName ] )` | Calling this method inside an input handler will defer the current input until the next state transition. The `client` is the state you want the behavioral FSM to act upon. Providing the optional `stateName` argument allows you to tell the FSM to wait until it transitions into that state at a later time before it attempts to replay the input. Input that is deferred is replayed after the new state's `_onEnter` handler has executed.
 `deferAndTransition( client, stateName )` | Defers the current input and immediately transitions to the specified state. The same as calling `deferUntilTransition( client, targetState)` and `transition( client, targetState )` in that order.
+`compositeState( client )` | Returns the client's "composite" state for an FSM hierarchy, where each state is separated by a period. For example, if a crosswalk FSM has a parent state of `vehiclesEnabled` and the child FSM for that parent state has a state value of `green`, then the composite state will be `vehiclesEnabled.green`.
 `on( eventName, callback )` | Method that adds a new subscriber `callback` to be fired whenever the FSM triggers an event matching the `eventName`. This method returns an object which contains a reference to the `callback`, `eventName` and an `off` method that can be invoked to unsubscribe the listener.
 `off( [eventName [, callback]] )` | In addition to being able to unsubscribe via the object returned by calling `on()`, this method can also be used to unsubscribe events.  Not providing any arguments will clear ALL event listeners from the FSM.  Providing only the `eventName` argument will clear all callbacks for that event.  Providing both `eventName` and `callback` will unsubscribe the specific listener.
 
