@@ -6,3 +6,4 @@
 [seriate](https://github.com/LeanKit-Labs/seriate)
 [halon](https://github.com/LeanKit-Labs/halon)
 [Workty](https://github.com/AlexLevshin/workty)
+[knx](https://bitbucket.org/ekarak/knx.js)
