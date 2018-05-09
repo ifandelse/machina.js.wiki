@@ -15,7 +15,7 @@ var fsm = new machina.Fsm({
 
 However, there are several events built into machina which you can take advantage of:
 
-##Transition
+## Transition
 The `transition` event is emitted just before the `_onEnter` of the new state is invoked. The event listener callbacks receive a single argument: an object containing `toState` and `fromState` properties. 
 Transition event's payload structure:
 ```javascript
@@ -27,7 +27,7 @@ Transition event's payload structure:
 }
 ```
 
-##Handling
+## Handling
 The `handling` event is emitted just before an input handler is invoked. Event listener callbacks receive a single argument: an object containing `inputType` (the name of the handler), whether or not it has been delegated (to a child FSM), the `ticket` if it has been delegated and the FSM's namespace.
 Handling event's payload structure:
 ```javascript
@@ -39,7 +39,7 @@ Handling event's payload structure:
 }
 ```
 
-##Handled
+## Handled
 The `handled` event is emitted just after an input handler completes execution. Event listener callbacks receive a single argument:  an object containing `inputType` (the name of the handler), whether or not it has been delegated (to a child FSM), the `ticket` if it has been delegated and the FSM's namespace.
 Handled event's payload structure:
 ```javascript
@@ -51,7 +51,7 @@ Handled event's payload structure:
 }
 ```
 
-##Nohandler
+## Nohandler
 The `nohandler` event is emitted when the FSM is asked to handle input, but no input handler for the current state matches the input. Event listener callbacks receive a single argument: an object containing `inputType` (the name of the handler), whether or not it has been delegated (to a child FSM), the `ticket` if it has been delegated, the FSM's namespace and the arguments provided when `handle` was invoked on the FSM.
 Nohandler event's payload structure:
 ```javascript
@@ -64,7 +64,7 @@ Nohandler event's payload structure:
 }
 ```
 
-##Invalidstate
+## Invalidstate
 The `invalidstate` event is emitted when someone tries to `transition` the FSM into a state which does not exist.  Event listener callbacks receive a single argument: an object containing `state` (current state), `attemptedState` (the state that doesn't exist on the FSM) and the FSM's `namespace`.
 Invalidstate event's payload structure:
 ```javascript
@@ -75,7 +75,7 @@ Invalidstate event's payload structure:
 }
 ```
 
-##Deferred
+## Deferred
 The `deferred` event is emitted when `deferUntilTransition` is used to queue up input for later replay.  Event listener callbacks receive a single argument: an object containing `state` (the current state of the FSM), the FSM's `namespace` and `queuedArgs`. The `queuedArgs` member is an object which contains the `type` of deferral (which is currently always `transition`), as well as the `args` (arguments as an array) that were passed to the input. The `queuedArgs` member will also contain an `untilState` member, which will be the string value of the `state` passed to `deferUntilTransition` if one was provided.
 Deferred event's payload structure:
 ```javascript
