@@ -1,4 +1,4 @@
-##Creating a Hierarchy
+## Creating a Hierarchy
 
 Both `machina.Fsm` and `machina.BehavioralFsm` instances support hierarchical relationships. Any state object under the `states` property can be given a `_child` member, which can be one of the following:
 
@@ -34,7 +34,7 @@ var crosswalk = new machina.Fsm( {
 } );
 ```
 
-###How Hierarchies Work
+### How Hierarchies Work
 
 * Input fed to the parent is passed to a child FSM (if one exists). If the child has a handler for the input, it handles it and any events emitted are bubbled up to the parent FSM and emitted from there (except for `nohandler` events).
 * If the child FSM does not have a handler for the input, it emits a `nohandler` event (just like any FSM normally would). The parent will detect this event and attempt to handle the input instead. If it doesn't have a handler, it will emit a `nohandler` event as well.
